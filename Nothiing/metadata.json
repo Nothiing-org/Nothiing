@@ -1,0 +1,8 @@
+{
+  "name": "nothiing - Privacy-First Messenger",
+  "description": "A production-grade encrypted messaging MVP focusing on zero-knowledge storage and user anonymity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
